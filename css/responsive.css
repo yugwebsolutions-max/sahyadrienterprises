@@ -119,8 +119,8 @@
 
 .modal-360-badge {
     display: inline-block;
-    background: #e6f7ee;
-    color: #007331;
+    background: #E8F3FC;
+    color: #0B3960;
     font-size: 0.68rem;
     font-weight: 700;
     letter-spacing: 0.8px;
@@ -133,7 +133,7 @@
 
 .modal-360-header h3 {
     font-size: 1.22rem;
-    color: #005a26;
+    color: #0B3960;
     margin: 0;
     font-weight: 700;
     line-height: 1.25;
@@ -170,9 +170,9 @@
 }
 
 .modal-tab-pill.active {
-    background: #009640;
+    background: #0066B3;
     color: #ffffff;
-    box-shadow: 0 2px 8px rgba(0, 150, 64, 0.3);
+    box-shadow: 0 2px 8px rgba(0, 102, 179, 0.3);
 }
 
 /* Header Window Actions (Fullscreen & Close) */
@@ -206,7 +206,7 @@
 
 .modal-action-btn:hover {
     background: #e2e8f0;
-    color: #005a26;
+    color: #0B3960;
     transform: scale(1.05);
 }
 
@@ -229,7 +229,7 @@
 
 .modal-360-stage {
     position: relative;
-    background: radial-gradient(circle, #ffffff 25%, #f1f6f3 100%);
+    background: radial-gradient(circle, #ffffff 25%, #F0F6FC 100%);
     flex: 1 1 auto;
     height: clamp(240px, 42vh, 400px);
     min-height: 220px;
@@ -313,7 +313,7 @@
 .hint-icon-glow svg {
     width: 14px;
     height: 14px;
-    color: #4ade80;
+    color: #38BDF8;
     display: block;
 }
 
@@ -364,8 +364,8 @@
 }
 
 .zoom-btn:hover {
-    background: #e6f7ee;
-    color: #009640;
+    background: #E8F3FC;
+    color: #0066B3;
 }
 
 .zoom-btn.reset-btn {
@@ -389,7 +389,7 @@
     background: rgba(255, 255, 255, 0.96) !important;
     border: 1px solid #cbd5e1 !important;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12) !important;
-    color: #005a26 !important;
+    color: #0B3960 !important;
     font-size: 1.45rem;
     line-height: 1;
     display: flex;
@@ -408,8 +408,8 @@
 .stage-rot-arrow:active,
 .stage-rot-arrow:focus-visible {
     outline: none !important;
-    border-color: #009640 !important;
-    box-shadow: 0 0 0 3px rgba(0, 150, 64, 0.25) !important;
+    border-color: #0066B3 !important;
+    box-shadow: 0 0 0 3px rgba(0, 102, 179, 0.25) !important;
 }
 
 .stage-rot-arrow:focus:not(:focus-visible) {
@@ -417,9 +417,9 @@
 }
 
 .stage-rot-arrow:hover {
-    background: #009640 !important;
+    background: #0066B3 !important;
     color: #ffffff !important;
-    border-color: #009640 !important;
+    border-color: #0066B3 !important;
     transform: translateY(-50%) scale(1.06);
 }
 
@@ -450,7 +450,7 @@
 .active-angle-name {
     font-size: 0.92rem;
     font-weight: 700;
-    color: #005a26;
+    color: #0B3960;
 }
 
 .active-angle-desc {
@@ -515,17 +515,17 @@
 }
 
 .modal-thumb-btn:hover {
-    border-color: #009640;
+    border-color: #0066B3;
     transform: translateY(-1px);
 }
 
 .modal-thumb-btn.active {
-    border-color: #009640;
-    box-shadow: 0 0 0 3px rgba(0, 150, 64, 0.22);
+    border-color: #0066B3;
+    box-shadow: 0 0 0 3px rgba(0, 102, 179, 0.22);
 }
 
 .modal-thumb-btn.active span {
-    color: #009640;
+    color: #0066B3;
 }
 
 /* Modal Footer Actions */

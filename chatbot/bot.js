@@ -73,7 +73,7 @@
             // Bullet points
             .replace(/^• (.*$)/gim, '<div style="display:flex; gap:6px; margin:3px 0;"><span>•</span><span>$1</span></div>')
             // Phone numbers clickable
-            .replace(/(\+91\s?\d{10})/g, '<a href="tel:$1" style="color:#009640; font-weight:700; text-decoration:none;">$1</a>')
+            .replace(/(\+91\s?\d{10})/g, '<a href="tel:$1" style="color:#0066B3; font-weight:700; text-decoration:none;">$1</a>')
             // Email clickable
             .replace(/([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})/g, '<a href="mailto:$1" style="color:#0284c7; text-decoration:underline;">$1</a>');
 
@@ -424,7 +424,6 @@
                         <option value="4 SIM IVR" selected>4 SIM IVR + WiFi</option>
                         <option value="8 SIM IVR">8 SIM IVR + WiFi</option>
                         <option value="IVR Solution">General IVR Solution</option>
-                        <option value="Distributor Enquiry">Distributor / Reseller Enquiry</option>
                     </select>
                 </div>
 
@@ -537,7 +536,7 @@
                         <h4>🎉 Thank You, ${escapeHtml(cleanName)}!</h4>
                         <p>Your enquiry for <strong>${escapeHtml(cleanReq)}</strong> has been received! Our telecom specialist will connect with you on <strong>+91 ${mobileVal}</strong> shortly.</p>
                         <div class="yug-bot-success-actions">
-                            <a href="tel:+919175630360" class="yug-bot-action-btn yug-bot-call-btn">
+                            <a href="tel:+919270193663" class="yug-bot-action-btn yug-bot-call-btn">
                                 📞 Call Specialist
                             </a>
                             <a href="https://wa.me/919270193663?text=Hi%2C%20I%20just%20submitted%20an%20enquiry%20for%20${encodeURIComponent(cleanReq)}." target="_blank" rel="noopener" class="yug-bot-action-btn yug-bot-wa-btn">
@@ -624,13 +623,13 @@
             addBotMessage(
                 `Sure! Please provide your details below and our team will prepare a custom quotation and arrange a live product demo for you:`,
                 [
-                    { label: '📞 Call Directly: +91 9175630360', action: 'call_helpline' }
+                    { label: '📞 Call Directly: +91 9270193663', action: 'call_helpline' }
                 ],
                 true,
                 chip.requirement || '4 SIM IVR'
             );
         } else if (chip.action === 'call_helpline') {
-            window.location.href = 'tel:+919175630360';
+            window.location.href = 'tel:+919270193663';
         } else if (chip.action === 'open_whatsapp') {
             window.open('https://wa.me/919270193663?text=Hi%2C%20I%20am%20interested%20in%20Sahyadri%20Enterprises%20Smart%20IVR%20solutions.', '_blank', 'noopener');
         } else if (chip.action === 'open_gallery_1') {

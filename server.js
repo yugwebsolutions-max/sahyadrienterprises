@@ -73,7 +73,7 @@ const server = http.createServer((req, res) => {
     <table role="presentation" border="0" cellpadding="0" cellspacing="0" width="100%" style="max-width:620px; margin:0 auto; background:#ffffff; border-radius:14px; overflow:hidden; box-shadow:0 10px 30px rgba(0,0,0,0.35);">
         <!-- Top Emerald Accent Bar -->
         <tr>
-            <td style="background:linear-gradient(90deg, #009640 0%, #10b981 100%); height:6px; font-size:0; line-height:0;">&nbsp;</td>
+            <td style="background:linear-gradient(90deg, #0066B3 0%, #F4791F 100%); height:6px; font-size:0; line-height:0;">&nbsp;</td>
         </tr>
         <!-- Header Section (Dark Slate) -->
         <tr>
@@ -83,7 +83,7 @@ const server = http.createServer((req, res) => {
                         <td>
                             <div style="display:inline-block; vertical-align:middle;">
                                 <h1 style="margin:0; font-size:22px; font-weight:800; color:#ffffff; letter-spacing:0.5px;">
-                                    SAHYADRI <span style="color:#009640;">SMART IVR</span>
+                                    SAHYADRI <span style="color:#F4791F;">SMART IVR</span>
                                 </h1>
                                 <p style="margin:4px 0 0; font-size:12px; color:#9ca3af; font-weight:500;">
                                     Business Telephony Solutions by Sahyadri Enterprises
@@ -91,7 +91,7 @@ const server = http.createServer((req, res) => {
                             </div>
                         </td>
                         <td align="right" style="vertical-align:middle;">
-                            <span style="background:rgba(0,150,64,0.18); border:1px solid rgba(0,150,64,0.4); color:#34d399; font-size:11px; font-weight:700; padding:6px 14px; border-radius:20px; text-transform:uppercase; letter-spacing:1px;">
+                            <span style="background:rgba(0, 102, 179,0.18); border:1px solid rgba(0, 102, 179,0.4); color:#38BDF8; font-size:11px; font-weight:700; padding:6px 14px; border-radius:20px; text-transform:uppercase; letter-spacing:1px;">
                                 🟢 New Lead
                             </span>
                         </td>
@@ -102,8 +102,8 @@ const server = http.createServer((req, res) => {
 
         <!-- Alert Notification Banner -->
         <tr>
-            <td style="background:#eafaf1; padding:16px 32px; border-bottom:1px solid #d1fae5;">
-                <p style="margin:0; font-size:14px; color:#065f46; font-weight:600;">
+            <td style="background:#E8F3FC; padding:16px 32px; border-bottom:1px solid #BFDBFE;">
+                <p style="margin:0; font-size:14px; color:#0B3960; font-weight:600;">
                     🎉 You have received a new business lead from your website!
                 </p>
             </td>
@@ -129,8 +129,8 @@ const server = http.createServer((req, res) => {
                         <td style="padding:14px 18px; font-size:13px; font-weight:600; color:#4b5563; border-bottom:1px solid #e5e7eb;">
                             📱 Customer Mobile Number
                         </td>
-                        <td style="padding:14px 18px; font-size:15px; font-weight:800; color:#009640; border-bottom:1px solid #e5e7eb;">
-                            <a href="tel:+91${cleanMobile}" style="color:#009640; text-decoration:none;">
+                        <td style="padding:14px 18px; font-size:15px; font-weight:800; color:#0066B3; border-bottom:1px solid #e5e7eb;">
+                            <a href="tel:+91${cleanMobile}" style="color:#0066B3; text-decoration:none;">
                                 +91 ${cleanMobile}
                             </a>
                         </td>
@@ -158,7 +158,7 @@ const server = http.createServer((req, res) => {
                             📞 Direct Call (Company)
                         </td>
                         <td style="padding:14px 18px; font-size:14px; font-weight:700; color:#111827; border-bottom:1px solid #e5e7eb;">
-                            <a href="tel:+919175630360" style="color:#009640; text-decoration:none;">
+                            <a href="tel:+919175630360" style="color:#0066B3; text-decoration:none;">
                                 ${directCall}
                             </a>
                         </td>
@@ -177,7 +177,7 @@ const server = http.createServer((req, res) => {
                 <table width="100%" border="0" cellpadding="0" cellspacing="0" style="margin-top:22px;">
                     <tr>
                         <td align="center" style="padding:6px 4px;">
-                            <a href="tel:+91${cleanMobile}" style="display:inline-block; width:85%; background:#009640; color:#ffffff; text-decoration:none; font-size:15px; font-weight:700; padding:13px 20px; border-radius:8px; text-align:center; box-shadow:0 4px 12px rgba(0,150,64,0.3);">
+                            <a href="tel:+91${cleanMobile}" style="display:inline-block; width:85%; background:#0066B3; color:#ffffff; text-decoration:none; font-size:15px; font-weight:700; padding:13px 20px; border-radius:8px; text-align:center; box-shadow:0 4px 12px rgba(0, 102, 179,0.3);">
                                 📞 Call Customer (+91 ${cleanMobile})
                             </a>
                         </td>
@@ -193,7 +193,7 @@ const server = http.createServer((req, res) => {
                     Sahyadri Smart IVR | Sahyadri Enterprises
                 </p>
                 <p style="margin:0; font-size:11px; color:#9ca3af;">
-                    Sales & Support: <a href="tel:+919175630360" style="color:#009640; text-decoration:none; font-weight:600;">+91 9175630360</a> &bull;
+                    Sales & Support: <a href="tel:+919175630360" style="color:#0066B3; text-decoration:none; font-weight:600;">+91 9175630360</a> &bull;
                     <a href="mailto:yugwebsolutions@gmail.com" style="color:#6b7280; text-decoration:none;">yugwebsolutions@gmail.com</a>
                 </p>
             </td>

@@ -1,14 +1,14 @@
 :root {
-    --bg-body: #0b0f14;
-    --bg-card: #151b22;
-    --bg-card-hover: #1c242e;
-    --border-subtle: #232d38;
-    --border-highlight: rgba(0, 150, 64, 0.4);
-    --yug-emerald: #009640;
-    --yug-emerald-light: #10b981;
-    --yug-emerald-tint: rgba(0, 150, 64, 0.12);
-    --yug-gold: #f59e0b;
-    --yug-blue: #0284c7;
+    --bg-body: #09111a;
+    --bg-card: #101b27;
+    --bg-card-hover: #162435;
+    --border-subtle: #1e2f42;
+    --border-highlight: rgba(0, 102, 179, 0.45);
+    --yug-emerald: #0066B3;
+    --yug-emerald-light: #38bdf8;
+    --yug-emerald-tint: rgba(0, 102, 179, 0.16);
+    --yug-gold: #F4791F;
+    --yug-blue: #0066B3;
     --yug-purple: #8b5cf6;
     --yug-red: #ef4444;
     --text-main: #f1f5f9;
@@ -43,7 +43,7 @@ body {
     justify-content: center;
     min-height: 100vh;
     padding: 24px;
-    background: radial-gradient(circle at 50% 20%, rgba(0, 150, 64, 0.15) 0%, rgba(11, 15, 20, 1) 70%);
+    background: radial-gradient(circle at 50% 20%, rgba(0, 102, 179, 0.15) 0%, rgba(11, 15, 20, 1) 70%);
 }
 
 .auth-card {
@@ -127,7 +127,7 @@ body {
 
 .form-input:focus {
     border-color: var(--yug-emerald);
-    box-shadow: 0 0 0 3px rgba(0, 150, 64, 0.2);
+    box-shadow: 0 0 0 3px rgba(0, 102, 179, 0.2);
 }
 
 .password-wrap {
@@ -193,7 +193,7 @@ body {
     color: var(--text-primary);
 }
 .role-tab.active {
-    background: rgba(0, 150, 64, 0.18);
+    background: rgba(0, 102, 179, 0.18);
     color: #34d399;
     border-color: rgba(16, 185, 129, 0.4);
 }
@@ -232,7 +232,7 @@ body {
 
 .auth-btn {
     width: 100%;
-    background: linear-gradient(135deg, var(--yug-emerald) 0%, #0d833b 100%);
+    background: linear-gradient(135deg, #0077CC 0%, #0B3960 100%);
     color: #ffffff;
     border: none;
     border-radius: 10px;
@@ -244,13 +244,13 @@ body {
     align-items: center;
     justify-content: center;
     gap: 8px;
-    box-shadow: 0 8px 20px rgba(0, 150, 64, 0.35);
+    box-shadow: 0 8px 20px rgba(0, 102, 179, 0.38);
     transition: transform 0.15s, box-shadow 0.2s;
 }
 
 .auth-btn:hover {
     transform: translateY(-1px);
-    box-shadow: 0 10px 25px rgba(0, 150, 64, 0.5);
+    box-shadow: 0 10px 25px rgba(0, 102, 179, 0.55);
 }
 
 .auth-btn:active {
@@ -280,7 +280,7 @@ body {
 
 .auth-hint code {
     color: var(--yug-emerald-light);
-    background: rgba(0, 150, 64, 0.15);
+    background: rgba(0, 102, 179, 0.15);
     padding: 2px 6px;
     border-radius: 4px;
     font-family: var(--font-mono);
@@ -634,7 +634,7 @@ body {
 
 .select-filter:focus {
     border-color: var(--yug-emerald);
-    box-shadow: 0 0 0 3px rgba(0, 150, 64, 0.2);
+    box-shadow: 0 0 0 3px rgba(0, 102, 179, 0.2);
 }
 
 .select-filter option {
@@ -962,7 +962,7 @@ body {
 }
 
 .global-menu-item.active {
-    background: rgba(0, 150, 64, 0.16);
+    background: rgba(0, 102, 179, 0.16);
     color: #34d399;
     font-weight: 600;
 }
@@ -1010,7 +1010,7 @@ body {
 
 .custom-select-wrap.open .custom-select-display {
     border-color: var(--yug-emerald);
-    box-shadow: 0 0 0 3px rgba(0, 150, 64, 0.2);
+    box-shadow: 0 0 0 3px rgba(0, 102, 179, 0.2);
 }
 
 .custom-select-wrap.open .select-chevron-icon {
@@ -1052,7 +1052,7 @@ body {
 }
 
 .select-opt.selected {
-    background: rgba(0, 150, 64, 0.18);
+    background: rgba(0, 102, 179, 0.18);
     color: #34d399;
     font-weight: 600;
 }
@@ -1183,7 +1183,7 @@ body {
 .sync-status-box.connected {
     background: rgba(16, 185, 129, 0.08);
     border-color: rgba(16, 185, 129, 0.3);
-    color: #a7f3d0;
+    color: #93C5FD;
 }
 
 .sync-status-box.disconnected {
@@ -1204,7 +1204,7 @@ body {
 }
 
 .sync-status-box.connected .sync-status-badge {
-    background: #065f46;
+    background: #0B3960;
     color: #34d399;
 }
 
