@@ -96,7 +96,7 @@
                 mobile: lead.mobile,
                 email: lead.email || 'Not Provided',
                 requirement: lead.requirement || 'IVR Solution',
-                directCall: '+91 9158308156',
+                directCall: '+91 9175630360',
                 source: lead.source || window.location.href,
                 status: 'New Lead',
                 dispatchStatus: targetEmail ? ('Dispatched to ' + targetEmail) : 'Captured in Sahyadri CRM'
@@ -292,7 +292,7 @@
                     formData.append('Customer Mobile Number', '+91 ' + cleanMobile);
                     formData.append('Requirement', cleanReq);
                     formData.append('Customer Email', (cleanEmail && cleanEmail !== 'Not Provided') ? cleanEmail : 'Not Provided');
-                    formData.append('Direct Call', '+91 9158308156');
+                    formData.append('Direct Call', '+91 9175630360');
                     formData.append('Submission Time', timestamp);
                     formData.append('Brand & Product', `${LEAD_CONFIG.productName} by ${LEAD_CONFIG.companyName}`);
                     formData.append('Source', cleanSource);

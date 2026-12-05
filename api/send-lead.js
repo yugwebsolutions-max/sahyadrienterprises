@@ -27,7 +27,7 @@ const CONFIG = {
     senderEmail: process.env.GMAIL_USER || 'yugwebsolutions@gmail.com',
     companyName: 'Sahyadri Enterprises',
     productName: 'Sahyadri Smart IVR',
-    companyPhone: '+91 9158308156',
+    companyPhone: '+91 9175630360',
     googleScriptUrl: process.env.GOOGLE_SCRIPT_URL || process.env.GOOGLE_SHEET_APP_SCRIPT_URL || 'https://script.google.com/macros/s/AKfycbwr34uSHjtbPsxRn6PbrfQzI4maNO1odMGwqBdqxUMScGVJawD44IDy6wJfYpFuDet-/exec'
 };
 
