@@ -23,8 +23,8 @@ try {
 
 // Configuration (Connected to Shared CRM & Google Sheet)
 const CONFIG = {
-    recipientEmail: process.env.LEAD_RECIPIENT_EMAIL || 'yugwebsolutions@gmail.com',
-    senderEmail: process.env.GMAIL_USER || 'yugwebsolutions@gmail.com',
+    recipientEmail: process.env.LEAD_RECIPIENT_EMAIL || 'sahyadrienterprises3636@gmail.com',
+    senderEmail: process.env.GMAIL_USER || 'sahyadrienterprises3636@gmail.com',
     companyName: 'Sahyadri Enterprises',
     productName: 'Sahyadri Smart IVR',
     companyPhone: '+91 9175630360',

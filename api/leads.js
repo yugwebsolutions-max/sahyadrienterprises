@@ -22,7 +22,7 @@ const ADMIN_CONFIG = {
     username: process.env.CRM_USERNAME || 'admin',
     password: process.env.CRM_PASSWORD || 'jay#1234.',
     secretToken: process.env.CRM_SECRET_TOKEN || 'yug_crm_sec_2026_tok',
-    recipientEmail: process.env.LEAD_RECIPIENT_EMAIL || 'yugwebsolutions@gmail.com'
+    recipientEmail: process.env.LEAD_RECIPIENT_EMAIL || 'sahyadrienterprises3636@gmail.com'
 };
 
 const KV_URL = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;

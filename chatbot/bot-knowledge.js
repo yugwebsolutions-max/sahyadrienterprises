@@ -9,7 +9,7 @@
  *  - Inbound & Outbound Calling, Multi-level IVR, Routing
  *  - Business Applications & Industry Recommendations
  *  - Warranty (1-Year Replacement), Shipping (5-8 days, ₹100-150), Return Policies
- *  - Direct Contact Info (+91 9270193663, yugwebsolutions@gmail.com)
+ *  - Direct Contact Info (+91 9270193663, sahyadrienterprises3636@gmail.com)
  *  - Smart Intent Matcher with score ranking & suggestion chips
  * ============================================================================
  */
@@ -22,7 +22,7 @@
             brandName: 'Sahyadri Smart IVR',
             company: 'Sahyadri Enterprises',
             phone: '+91 9270193663',
-            email: 'yugwebsolutions@gmail.com',
+            email: 'sahyadrienterprises3636@gmail.com',
             whatsapp: 'https://wa.me/919270193663?text=Hi%2C%20I%20am%20interested%20in%20Sahyadri%20Enterprises%20Smart%20IVR%20solutions.',
             warranty: '1-Year Full Replacement Warranty for any technical defect (from purchase & activation date)',
             shipping: '₹100 - ₹150 per device depending on pin code. Delivery in 5-8 business days across India.',
@@ -358,7 +358,7 @@ Our technical support team assists you with setup and configuration!`,
                 response: `📞 **Sahyadri Enterprises - Contact Information:**
 
 • **Sales & Technical Helpline**: **+91 9270193663**
-• **Official Email**: **yugwebsolutions@gmail.com**
+• **Official Email**: **sahyadrienterprises3636@gmail.com**
 • **WhatsApp Support**: **+91 9270193663**
 • **Support Hours**: Monday to Saturday, 9:30 AM – 7:00 PM IST
 • **Location**: India

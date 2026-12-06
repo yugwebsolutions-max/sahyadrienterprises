@@ -15,12 +15,12 @@
     'use strict';
 
     const LEAD_CONFIG = {
-        recipientEmail: 'yugwebsolutions@gmail.com',
-        formSubmitToken: 'f40be870712b3641a8926657ccfe7d90',
+        recipientEmail: 'sahyadrienterprises3636@gmail.com',
+        formSubmitToken: '',
         companyName: 'Sahyadri Enterprises',
         productName: 'Sahyadri Smart IVR',
         vercelEndpoint: '/api/send-lead',
-        directFormSubmitUrl: 'https://formsubmit.co/f40be870712b3641a8926657ccfe7d90',
+        directFormSubmitUrl: '',
         localNodeEndpoint: 'http://localhost:3000/api/leads',
         storageKey: 'yug_leads_tracker',
         crmStorageKey: 'yug_crm_leads',

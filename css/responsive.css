@@ -899,10 +899,16 @@
     /* Security alert toast position on mobile */
     .yug-security-toast {
         bottom: 16px !important;
-        right: 50% !important;
-        transform: translateX(50%) !important;
-        max-width: 90% !important;
+        left: 16px !important;
+        right: 16px !important;
+        transform: translateY(24px) !important;
+        max-width: calc(100vw - 32px) !important;
+        justify-content: center;
         text-align: center;
         font-size: 0.8rem !important;
+    }
+
+    .yug-security-toast.active {
+        transform: translateY(0) !important;
     }
 }

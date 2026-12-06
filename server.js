@@ -194,7 +194,7 @@ const server = http.createServer((req, res) => {
                 </p>
                 <p style="margin:0; font-size:11px; color:#9ca3af;">
                     Sales & Support: <a href="tel:+919175630360" style="color:#0066B3; text-decoration:none; font-weight:600;">+91 9175630360</a> &bull;
-                    <a href="mailto:yugwebsolutions@gmail.com" style="color:#6b7280; text-decoration:none;">yugwebsolutions@gmail.com</a>
+                    <a href="mailto:sahyadrienterprises3636@gmail.com" style="color:#6b7280; text-decoration:none;">sahyadrienterprises3636@gmail.com</a>
                 </p>
             </td>
         </tr>
