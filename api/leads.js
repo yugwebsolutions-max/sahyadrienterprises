@@ -35,6 +35,14 @@ const TMP_ADMIN_AUTH_FILE = path.join('/tmp', 'yug_admin_auth.json');
 
 let memoryAdminAuth = null;
 
+// Active Google Apps Script Web App URL (declared early so admin credentials can persist in Apps Script PropertiesService)
+let activeGoogleScriptUrl = process.env.GOOGLE_SCRIPT_URL || process.env.GOOGLE_SHEET_APP_SCRIPT_URL || 'https://script.google.com/macros/s/AKfycbwr34uSHjtbPsxRn6PbrfQzI4maNO1odMGwqBdqxUMScGVJawD44IDy6wJfYpFuDet-/exec';
+try {
+    if (!activeGoogleScriptUrl && fs.existsSync(GOOGLE_URL_FILE)) {
+        activeGoogleScriptUrl = fs.readFileSync(GOOGLE_URL_FILE, 'utf8').trim();
+    }
+} catch (e) {}
+
 // Read Admin credentials (managed exclusively by Super Admin)
 async function readAdminCredentials() {
     const defaults = {
@@ -62,7 +70,24 @@ async function readAdminCredentials() {
         } catch (e) {}
     }
 
-    // 2. Try Local File
+    // 2. Try Permanent Cloud Store via Google Apps Script PropertiesService (survives Vercel cold starts)
+    if (activeGoogleScriptUrl && activeGoogleScriptUrl.includes('script.google.com')) {
+        try {
+            const sep = activeGoogleScriptUrl.includes('?') ? '&' : '?';
+            const gUrl = `${activeGoogleScriptUrl}${sep}action=get_admin_auth&secret=${encodeURIComponent(ADMIN_CONFIG.secretToken)}&_t=${Date.now()}`;
+            const gRes = await fetch(gUrl);
+            if (gRes.ok) {
+                const gData = await gRes.json();
+                if (gData && gData.success && gData.credentials && gData.credentials.username && gData.credentials.password) {
+                    memoryAdminAuth = gData.credentials;
+                    try { fs.writeFileSync(TMP_ADMIN_AUTH_FILE, JSON.stringify(gData.credentials, null, 2), 'utf8'); } catch (e) {}
+                    return gData.credentials;
+                }
+            }
+        } catch (e) {}
+    }
+
+    // 3. Try Local File
     try {
         if (fs.existsSync(LOCAL_ADMIN_AUTH_FILE)) {
             const parsed = JSON.parse(fs.readFileSync(LOCAL_ADMIN_AUTH_FILE, 'utf8'));
@@ -73,7 +98,7 @@ async function readAdminCredentials() {
         }
     } catch (e) {}
 
-    // 3. Try /tmp File
+    // 4. Try /tmp File
     try {
         if (fs.existsSync(TMP_ADMIN_AUTH_FILE)) {
             const parsed = JSON.parse(fs.readFileSync(TMP_ADMIN_AUTH_FILE, 'utf8'));
@@ -96,6 +121,7 @@ async function writeAdminCredentials(creds) {
     };
     memoryAdminAuth = record;
 
+    // 1. Upstash / Vercel KV
     if (KV_URL && KV_TOKEN) {
         try {
             await fetch(`${KV_URL}/set/yug_crm_admin_auth`, {
@@ -109,19 +135,28 @@ async function writeAdminCredentials(creds) {
         } catch (e) {}
     }
 
+    // 2. Permanent Cloud Store via Google Apps Script PropertiesService
+    if (activeGoogleScriptUrl && activeGoogleScriptUrl.includes('script.google.com')) {
+        try {
+            await fetch(activeGoogleScriptUrl, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    action: 'set_admin_auth',
+                    secret: ADMIN_CONFIG.secretToken,
+                    username: record.username,
+                    password: record.password,
+                    updatedAt: record.updatedAt
+                })
+            });
+        } catch (e) {}
+    }
+
     try { fs.writeFileSync(LOCAL_ADMIN_AUTH_FILE, JSON.stringify(record, null, 2), 'utf8'); } catch (e) {}
     try { fs.writeFileSync(TMP_ADMIN_AUTH_FILE, JSON.stringify(record, null, 2), 'utf8'); } catch (e) {}
 
     return record;
 }
-
-// Active Google Apps Script Web App URL
-let activeGoogleScriptUrl = process.env.GOOGLE_SCRIPT_URL || process.env.GOOGLE_SHEET_APP_SCRIPT_URL || 'https://script.google.com/macros/s/AKfycbwr34uSHjtbPsxRn6PbrfQzI4maNO1odMGwqBdqxUMScGVJawD44IDy6wJfYpFuDet-/exec';
-try {
-    if (!activeGoogleScriptUrl && fs.existsSync(GOOGLE_URL_FILE)) {
-        activeGoogleScriptUrl = fs.readFileSync(GOOGLE_URL_FILE, 'utf8').trim();
-    }
-} catch (e) {}
 
 // In-Memory Warm Cache
 let memoryLeads = null;

@@ -19,7 +19,8 @@
  * ============================================================================
  */
 
-const SHEET_NAME = 'Sahyadri Leads';
+const SHEET_NAME = 'Leads';
+const CRM_AUTH_SECRET = 'yug_crm_sec_2026_tok';
 const HEADERS = [
   'Lead ID',
   'Date & Time (IST)',
@@ -125,6 +126,21 @@ function doGet(e) {
         timestamp: new Date().toISOString()
       }, e);
     }
+
+    // Permanent Admin Credentials Read (Private ScriptProperties, protected by secret)
+    if (action === 'get_admin_auth') {
+      const secret = (e && e.parameter && e.parameter.secret) ? String(e.parameter.secret).trim() : '';
+      if (secret !== CRM_AUTH_SECRET) {
+        return respondJson({ success: false, error: 'Unauthorized' }, e);
+      }
+      const raw = PropertiesService.getScriptProperties().getProperty('CRM_ADMIN_AUTH');
+      if (raw) {
+        try {
+          return respondJson({ success: true, credentials: JSON.parse(raw) }, e);
+        } catch (pe) {}
+      }
+      return respondJson({ success: true, credentials: null }, e);
+    }
     
     const lastRow = sheet.getLastRow();
     if (lastRow <= 1) {
@@ -202,6 +218,23 @@ function doPost(e) {
     }
     
     const action = data.action || (e.parameter ? e.parameter.action : 'add');
+
+    // ----------------------------------------------------
+    // Action 0: SAVE PERMANENT ADMIN CREDENTIALS (Super Admin)
+    // ----------------------------------------------------
+    if (action === 'set_admin_auth') {
+      const secret = String(data.secret || '').trim();
+      if (secret !== CRM_AUTH_SECRET) {
+        return respondJson({ success: false, error: 'Unauthorized' });
+      }
+      const record = {
+        username: String(data.username || 'admin').trim(),
+        password: String(data.password || '').trim(),
+        updatedAt: data.updatedAt || new Date().toISOString()
+      };
+      PropertiesService.getScriptProperties().setProperty('CRM_ADMIN_AUTH', JSON.stringify(record));
+      return respondJson({ success: true, action: 'set_admin_auth', username: record.username });
+    }
     
     // ----------------------------------------------------
     // Action 1: DELETE LEAD
